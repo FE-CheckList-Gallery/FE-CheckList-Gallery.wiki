@@ -32,4 +32,5 @@
 
 ### merge
 
-merge 시에는 본 레포지토리의 dev브랜치에 pull request 넣으시면 됩니다.
+merge 시에는 반드시 먼저 본 레포지토리의 dev에서 pull을 시행해 충돌을 확인->해결한 후
+본 레포지토리의 dev브랜치에 pull request 넣으시면 됩니다.
