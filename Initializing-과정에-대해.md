@@ -12,7 +12,7 @@ Vite은 최근 Create-React-App을 사용했을 때 기본으로 구성되어있
 React + TS 템플릿을 선택했습니다.<br>
 <br>
 ```bash
-npm create vite@latest [폴더명]
+$ npm create vite@latest [폴더명]
 ```
 <br><br>
 # Eslint
@@ -20,14 +20,14 @@ npm create vite@latest [폴더명]
 Eslint를 설치합니다.
 <br>
 ```bash
-npm i -g eslint
+$ npm i -g eslint
 ```
 <br>
 프로젝트 폴더에 들어간 뒤 터미널 환경에서 eslint 명령어를 사용할 수 있습니다.
 <br>
 
 ```bash
-eslint --init
+$ eslint --init
 ```
 <br>
 명령어를 실행하면 몇 가지 설문조사를 거쳐 사용자에게 맞는 플러그인을 세팅해줍니다.
@@ -82,7 +82,74 @@ npm run lint
 룰 추가.
 
 <br><br>
-# gh-pages
+# styled-component
+<img src='https://user-images.githubusercontent.com/50083131/173188591-14b4fe15-fa97-43be-8c1a-f2045b2b26bd.png' height=200px width=200px/>
+<br><br>
+Typescript 환경에서 Styled-component를 사용하려면 다음 명령어를 통해 두 패키지를 설치합니다.
+<br><br>
+
+```bash
+$ npm i styled-components && npm i -D @types/styled-components
+```
+<br>
+설치되었다면 src 폴더에 styled-component 세팅을 위한 styles폴더를 만듭니다.<br>
+styles 폴더에는 세 가지 파일을 만듭니다. 또한 기본 세팅되어있는 css를 모두 걷어내주었습니다.
+
+```bash
+── src
+   ├── global-style.ts (css reset 등 전역 스타일 설정)
+   ├── styled.d.ts (theme.ts에 생성되는 테마 object type 정의)
+   └── theme.ts (전역으로 제공하는 palette, device size 등 정의)
+``` 
+global-style.ts 파일에 css reset을 넣어주기 위해. [에릭 마이어의 css reset](https://meyerweb.com/eric/tools/css/reset/)을 넣어주는 styled-reset 라이브러리를 설치했습니다.
+<br><br>
+
+```bash
+npm i styled-reset
+```
+<br>
+이렇게 세팅된 세 파일의 코드 초기상태는 다음과 같습니다.
+<br><br>
+
+**global-style.ts**
+```typescript
+import { createGlobalStyle } from 'styled-components';
+import { reset } from 'styled-reset';
+
+export const GlobalStyle = createGlobalStyle`
+  ${reset};
+  html, body{
+  }
+
+`;
+```
+**styled.d.ts**
+```typescript
+import 'styled-components';
+
+declare module 'styled-components'{
+    export interface DefaultTheme {
+        palette:{
+
+        }
+    }
+}
+`;
+```
+
+**theme.ts**
+```typescript
+import { DefaultTheme } from 'styled-components';
+
+export const theme:DefaultTheme = {
+  palette: {
+
+  },
+
+};
+```
+<br><br>
+# react-router-dom
 
 <br><br>
-# styled-component
+# gh-pages
