@@ -15,7 +15,7 @@
 이외에는 자의적 판단으로 자유롭게 작성가능
 
 <br><br>
-# Flow Guide
+# Flow & Branch Guide
 
 ### flow
 
