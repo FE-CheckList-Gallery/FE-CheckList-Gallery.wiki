@@ -93,7 +93,7 @@ $ npm i styled-components && npm i -D @types/styled-components
 ```
 <br>
 설치되었다면 src 폴더에 styled-component 세팅을 위한 styles폴더를 만듭니다.<br>
-styles 폴더에는 세 가지 파일을 만듭니다. 또한 기본 세팅되어있는 css를 모두 걷어내주었습니다.
+styles 폴더에는 세 가지 파일을 만듭니다. 또한 기본 세팅 되어있는 css를 모두 걷어내 주었습니다.
 
 ```bash
 ── src
