@@ -8,9 +8,9 @@
 <br><br>
 ### actions 종류
 
-- feat : 새로운 기능 initializing
-- fix : 기능 fix시 
-- docs : readme등 문서 수정 시
+- Feat : 새로운 기능 initializing
+- Fix : 기능 fix시 
+- Docs : readme등 문서 수정 시
 
 <br>
 이외에는 자의적 판단으로 자유롭게 작성가능
