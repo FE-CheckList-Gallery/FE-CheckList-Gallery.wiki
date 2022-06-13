@@ -2,7 +2,7 @@
 
 ### 메시지 형식
 
-- header(필수) [actions] title
+- header(필수) actions: title
 - body (선택) 
 - footer (선택) 
 <br><br>
@@ -10,7 +10,8 @@
 
 - feat : 새로운 기능 initializing
 - fix : 기능 fix시 
-- readme : readme 수정 시
+- docs : readme등 문서 수정 시
+
 <br>
 이외에는 자의적 판단으로 자유롭게 작성가능
 
