@@ -148,8 +148,3 @@ export const theme:DefaultTheme = {
 
 };
 ```
-<br><br>
-# react-router-dom
-
-<br><br>
-# gh-pages
