@@ -5,7 +5,7 @@
 ❓ **path alias**: 자신이 원하는 경로에 별칭을 정해두는 것.
 
 ## 발단
-현재 우리가 모듈을 import하는 방식을 살펴보자.
+현재 FE-CheckList-Gallery에서 모듈을 import하는 방식을 살펴보자.
 ``` js
 import styled from 'styled-components';
 import IconW from '../../images/GithubIconWhite.png';
