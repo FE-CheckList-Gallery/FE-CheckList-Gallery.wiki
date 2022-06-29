@@ -14,6 +14,12 @@ Passport.js를 이용한 OAuth 구현은 프론트엔드 / 백엔드가 철저�
 또한 이 글에서 사용되는 URL에 대해서는 [깃허브 Oauth 공식문서](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps)에 다 나와있습니다.
 
 ## Flow
+
+<br>
+
+**간략한 로그인 과정**
+<img src='https://user-images.githubusercontent.com/50083131/176512561-dc140f00-f81c-4d9c-a532-7ebf9f105c4f.png' height=550px width=750px//>
+
 <br>
 
 **1. 먼저, 일반적으로 login with github 버튼을 눌렀을 때 리다이렉트 되는 페이지의 URL은 다음과 같습니다.**
