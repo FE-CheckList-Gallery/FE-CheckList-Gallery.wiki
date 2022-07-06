@@ -64,7 +64,7 @@ npm run lint
 해결한 오류 목록
 
 💣 problem : 'react/jsx-filename-extension' / JSX not allowed in files with extension '.tsx'<br>
-💡 solution : "react/jsx-filename-extension":["warn",{"extensions":[".tsx"]} } 룰 추가<br>
+💡 solution : "react/jsx-filename-extension":["warn",{"extensions":[".tsx"]} ] 룰 추가<br>
 <br>
 💣 problem : 'import/no-unresolved' / Unable to resolve path to module './App'<br>
 💡 solution : eslint-import-resolver-typescript 패키지 설치<br>
