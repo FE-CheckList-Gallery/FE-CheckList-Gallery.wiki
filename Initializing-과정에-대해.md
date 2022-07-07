@@ -67,7 +67,7 @@ npm run lint
 💡 solution : "react/jsx-filename-extension":["warn",{"extensions":[".tsx"]} ] 룰 추가<br>
 <br>
 💣 problem : 'import/no-unresolved' / Unable to resolve path to module './App'<br>
-💡 solution : eslint-import-resolver-typescript 패키지 설치<br>
+💡 solution : eslint-import-resolver-typescript 패키지 설치 후 "settings":{"import/resolver":{"typescript":{}}} 추가<br>
 <br>
 💣 problem : 'import/extensions' / Missing file extension 'tsx' from './App'<br>
 💡 solution : 
