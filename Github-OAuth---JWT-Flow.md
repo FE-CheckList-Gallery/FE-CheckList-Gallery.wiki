@@ -18,7 +18,7 @@ Passport.js를 이용한 OAuth 구현은 프론트엔드 / 백엔드가 철저�
 <br>
 
 **간략한 로그인 과정**
-<img src='https://user-images.githubusercontent.com/50083131/176512561-dc140f00-f81c-4d9c-a532-7ebf9f105c4f.png' height=550px width=750px//>
+<img src='https://user-images.githubusercontent.com/50083131/176512561-dc140f00-f81c-4d9c-a532-7ebf9f105c4f.png'>
 
 <br>
 
